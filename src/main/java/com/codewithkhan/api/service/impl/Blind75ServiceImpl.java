@@ -32,12 +32,13 @@ public class Blind75ServiceImpl implements Blind75Service {
 
     @Override
     public List<Blind75Problem> getAllProblems() {
-        return problemRepository.findAll();
+        return problemRepository.findAllByOrderBySequenceNumberAsc();
     }
 
     @Override
     public Blind75Problem addProblem(Blind75ProblemRequest request) {
         Blind75Problem problem = Blind75Problem.builder()
+                .sequenceNumber(request.getSequenceNumber())
                 .title(request.getTitle())
                 .difficulty(request.getDifficulty())
                 .topics(request.getTopics())
@@ -45,6 +46,28 @@ public class Blind75ServiceImpl implements Blind75Service {
                 .videoUrl(request.getVideoUrl())
                 .build();
         return problemRepository.save(problem);
+    }
+
+    @Override
+    public Blind75Problem updateProblem(UUID id, Blind75ProblemRequest request) {
+        Blind75Problem problem = problemRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Problem not found with id: " + id));
+
+        problem.setSequenceNumber(request.getSequenceNumber());
+        problem.setTitle(request.getTitle());
+        problem.setDifficulty(request.getDifficulty());
+        problem.setTopics(request.getTopics());
+        problem.setLeetcodeUrl(request.getLeetcodeUrl());
+        problem.setVideoUrl(request.getVideoUrl());
+
+        return problemRepository.save(problem);
+    }
+
+    @Override
+    public void deleteProblem(UUID id) {
+        Blind75Problem problem = problemRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Problem not found with id: " + id));
+        problemRepository.delete(problem);
     }
 
     @Override

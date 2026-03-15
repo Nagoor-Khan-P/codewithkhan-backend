@@ -11,6 +11,8 @@ import java.util.UUID;
 public interface Blind75Service {
     List<Blind75Problem> getAllProblems();
     Blind75Problem addProblem(Blind75ProblemRequest request);
+    Blind75Problem updateProblem(UUID id, Blind75ProblemRequest request);
+    void deleteProblem(UUID id);
     List<UserBlind75Progress> getUserProgress(UUID userId);
     UserBlind75Progress updateProgress(UUID userId, UUID problemId, ProgressUpdateRequest request);
 }

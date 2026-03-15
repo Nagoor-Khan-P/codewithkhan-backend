@@ -36,10 +36,19 @@ public class DataSeeder implements CommandLineRunner {
 
         try {
             List<Blind75Problem> problems = mapper.readValue(inputStream, typeReference);
+            int sequence = 1;
             for (Blind75Problem problem : problems) {
-                if (!blind75ProblemRepository.existsByTitle(problem.getTitle())) {
+                Blind75Problem existing = blind75ProblemRepository.findByTitle(problem.getTitle());
+                if (existing == null) {
+                    problem.setSequenceNumber(sequence);
                     blind75ProblemRepository.save(problem);
+                } else {
+                    if (existing.getSequenceNumber() == null || !existing.getSequenceNumber().equals(sequence)) {
+                        existing.setSequenceNumber(sequence);
+                        blind75ProblemRepository.save(existing);
+                    }
                 }
+                sequence++;
             }
             System.out.println("Finished seeding Blind 75 problems.");
         } catch (Exception e) {

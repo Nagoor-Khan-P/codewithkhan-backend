@@ -5,6 +5,8 @@ import lombok.Data;
 
 @Data
 public class Blind75ProblemRequest {
+    private Integer sequenceNumber;
+
     @NotBlank
     private String title;
 

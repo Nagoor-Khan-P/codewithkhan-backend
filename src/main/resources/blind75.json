@@ -6,7 +6,7 @@
                        "Arrays"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/two-sum/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "https://youtu.be/MPd0aceeOEI?si=lew5ddi9_r6W4v-G"
     },
     {
         "title":  "Best Time to Buy and Sell Stock",
@@ -15,7 +15,7 @@
                        "Arrays"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Contains Duplicate",
@@ -60,7 +60,7 @@
                        "Arrays"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Search in Rotated Sorted Array",
@@ -69,7 +69,7 @@
                        "Arrays"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/search-in-rotated-sorted-array/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "3 Sum",
@@ -78,7 +78,7 @@
                        "Arrays"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/3sum/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Container With Most Water",
@@ -87,7 +87,7 @@
                        "Arrays"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/container-with-most-water/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Sum of Two Integers",
@@ -114,7 +114,7 @@
                        "Bit Manipulation"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/counting-bits/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Missing Number",
@@ -123,7 +123,7 @@
                        "Bit Manipulation"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/missing-number/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Reverse Bits",
@@ -135,46 +135,46 @@
         "videoUrl":  "Will soon come"
     },
     {
-        "title":  "Reverse a Linked List",
+        "title":  "Reverse a Will soon comeed List",
         "difficulty":  "Easy",
         "topics":  [
-                       "Linked List"
+                       "Will soon comeed List"
                    ],
-        "leetcodeUrl":  "https://leetcode.com/problems/reverse-linked-list/",
-        "videoUrl":  "LINK"
+        "leetcodeUrl":  "https://leetcode.com/problems/reverse-Will soon comeed-list/",
+        "videoUrl":  "Will soon come"
     },
     {
-        "title":  "Detect Cycle in a Linked List",
+        "title":  "Detect Cycle in a Will soon comeed List",
         "difficulty":  "Easy",
         "topics":  [
-                       "Linked List"
+                       "Will soon comeed List"
                    ],
-        "leetcodeUrl":  "https://leetcode.com/problems/linked-list-cycle/",
+        "leetcodeUrl":  "https://leetcode.com/problems/Will soon comeed-list-cycle/",
         "videoUrl":  "Will soon come"
     },
     {
         "title":  "Merge Two Sorted Lists",
         "difficulty":  "Easy",
         "topics":  [
-                       "Linked List"
+                       "Will soon comeed List"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/merge-two-sorted-lists/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Merge K Sorted Lists",
         "difficulty":  "Hard",
         "topics":  [
-                       "Linked List"
+                       "Will soon comeed List"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/merge-k-sorted-lists/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Remove Nth Node From End Of List",
         "difficulty":  "Medium",
         "topics":  [
-                       "Linked List"
+                       "Will soon comeed List"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
         "videoUrl":  "Will soon come"
@@ -183,7 +183,7 @@
         "title":  "Reorder List",
         "difficulty":  "Medium",
         "topics":  [
-                       "Linked List"
+                       "Will soon comeed List"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/reorder-list/",
         "videoUrl":  "Will soon come"
@@ -195,7 +195,7 @@
                        "Dynamic Programming"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/climbing-stairs/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Coin Change",
@@ -213,7 +213,7 @@
                        "Dynamic Programming"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/longest-increasing-subsequence/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Longest Common Subsequence",
@@ -222,7 +222,7 @@
                        "Dynamic Programming"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/longest-common-subsequence/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Word Break Problem",
@@ -231,7 +231,7 @@
                        "Dynamic Programming"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/word-break/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Combination Sum",
@@ -249,7 +249,7 @@
                        "Dynamic Programming"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/house-robber/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "House Robber II",
@@ -258,7 +258,7 @@
                        "Dynamic Programming"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/house-robber-ii/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Decode Ways",
@@ -267,7 +267,7 @@
                        "Dynamic Programming"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/decode-ways/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Unique Paths",
@@ -276,7 +276,7 @@
                        "Dynamic Programming"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/unique-paths/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Jump Game",
@@ -285,7 +285,7 @@
                        "Dynamic Programming"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/jump-game/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Longest Substring Without Repeating Characters",
@@ -312,7 +312,7 @@
                        "Strings"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/minimum-window-substring/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Valid Anagram",
@@ -321,7 +321,7 @@
                        "Strings"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/valid-anagram/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Group Anagrams",
@@ -330,7 +330,7 @@
                        "Strings"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/group-anagrams/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Valid Parentheses",
@@ -339,7 +339,7 @@
                        "Strings"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/valid-parentheses/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Valid Palindrome",
@@ -357,7 +357,7 @@
                        "Strings"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/longest-palindromic-substring/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Palindromic Substrings",
@@ -384,7 +384,7 @@
                        "Graphs"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/clone-graph/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Course Schedule",
@@ -393,7 +393,7 @@
                        "Graphs"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/course-schedule/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Pacific Atlantic Water Flow",
@@ -456,7 +456,7 @@
                        "Intervals"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/insert-interval/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Merge Intervals",
@@ -474,7 +474,7 @@
                        "Intervals"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/non-overlapping-intervals/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Meeting Rooms (Leetcode Premium)",
@@ -510,7 +510,7 @@
                        "Matrix"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/spiral-matrix/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Rotate Image",
@@ -519,7 +519,7 @@
                        "Matrix"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/rotate-image/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Word Search",
@@ -528,7 +528,7 @@
                        "Matrix"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/word-search/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Maximum Depth of Binary Tree",
@@ -537,7 +537,7 @@
                        "Trees"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Same Tree",
@@ -546,7 +546,7 @@
                        "Trees"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/same-tree/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Invert/Flip Binary Tree",
@@ -564,7 +564,7 @@
                        "Trees"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Binary Tree Level Order Traversal",
@@ -600,7 +600,7 @@
                        "Trees"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Validate Binary Search Tree",
@@ -627,7 +627,7 @@
                        "Trees"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Implement Trie (Prefix Tree)",
@@ -636,7 +636,7 @@
                        "Trees"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/implement-trie-prefix-tree/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Add and Search Word",
@@ -645,7 +645,7 @@
                        "Trees"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/add-and-search-word-data-structure-design/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Word Search II",
@@ -654,7 +654,7 @@
                        "Trees"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/word-search-ii/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Top K Frequent Elements",
@@ -663,7 +663,7 @@
                        "Heaps"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/top-k-frequent-elements/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     },
     {
         "title":  "Find Median from Data Stream",
@@ -672,6 +672,6 @@
                        "Heaps"
                    ],
         "leetcodeUrl":  "https://leetcode.com/problems/find-median-from-data-stream/",
-        "videoUrl":  "LINK"
+        "videoUrl":  "Will soon come"
     }
 ]

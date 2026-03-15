@@ -18,6 +18,8 @@ public class Blind75Problem {
     @GeneratedValue(strategy = GenerationType.UUID)
     private java.util.UUID id;
 
+    private Integer sequenceNumber;
+
     @Column(nullable = false)
     private String title;
 

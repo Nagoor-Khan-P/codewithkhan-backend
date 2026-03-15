@@ -39,6 +39,24 @@ public class Blind75Controller {
         return new ResponseEntity<>(problem, HttpStatus.CREATED);
     }
 
+    // Admin only can update a problem
+    @PutMapping("/problems/{id}")
+    @PreAuthorize("hasAuthority('ADMIN')")
+    public ResponseEntity<Blind75Problem> updateProblem(
+            @PathVariable UUID id,
+            @Valid @RequestBody Blind75ProblemRequest request) {
+        Blind75Problem updatedProblem = blind75Service.updateProblem(id, request);
+        return ResponseEntity.ok(updatedProblem);
+    }
+
+    // Admin only can delete a problem
+    @DeleteMapping("/problems/{id}")
+    @PreAuthorize("hasAuthority('ADMIN')")
+    public ResponseEntity<Void> deleteProblem(@PathVariable UUID id) {
+        blind75Service.deleteProblem(id);
+        return ResponseEntity.noContent().build();
+    }
+
     // Authenticated user tracking their progress
     @GetMapping("/progress")
     @PreAuthorize("hasAnyAuthority('USER', 'ADMIN')")
