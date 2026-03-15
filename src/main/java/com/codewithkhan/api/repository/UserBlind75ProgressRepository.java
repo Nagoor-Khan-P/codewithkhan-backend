@@ -11,5 +11,5 @@ import java.util.UUID;
 @Repository
 public interface UserBlind75ProgressRepository extends JpaRepository<UserBlind75Progress, Long> {
     List<UserBlind75Progress> findByUserId(UUID userId);
-    Optional<UserBlind75Progress> findByUserIdAndProblemId(UUID userId, Long problemId);
+    Optional<UserBlind75Progress> findByUserIdAndProblemId(UUID userId, UUID problemId);
 }

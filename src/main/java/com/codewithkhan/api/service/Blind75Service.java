@@ -12,5 +12,5 @@ public interface Blind75Service {
     List<Blind75Problem> getAllProblems();
     Blind75Problem addProblem(Blind75ProblemRequest request);
     List<UserBlind75Progress> getUserProgress(UUID userId);
-    UserBlind75Progress updateProgress(UUID userId, Long problemId, ProgressUpdateRequest request);
+    UserBlind75Progress updateProgress(UUID userId, UUID problemId, ProgressUpdateRequest request);
 }

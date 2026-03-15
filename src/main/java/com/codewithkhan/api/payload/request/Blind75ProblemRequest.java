@@ -11,8 +11,7 @@ public class Blind75ProblemRequest {
     @NotBlank
     private String difficulty;
 
-    @NotBlank
-    private String topic;
+    private java.util.List<String> topics;
 
     private String leetcodeUrl;
     

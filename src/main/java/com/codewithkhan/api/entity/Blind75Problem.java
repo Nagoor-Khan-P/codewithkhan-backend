@@ -15,8 +15,8 @@ import lombok.NoArgsConstructor;
 public class Blind75Problem {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private java.util.UUID id;
 
     @Column(nullable = false)
     private String title;
@@ -24,8 +24,10 @@ public class Blind75Problem {
     @Column(nullable = false)
     private String difficulty;
 
-    @Column(nullable = false)
-    private String topic;
+    @ElementCollection
+    @CollectionTable(name = "blind_75_problem_topics", joinColumns = @JoinColumn(name = "problem_id"))
+    @Column(name = "topic")
+    private java.util.List<String> topics;
 
     private String leetcodeUrl;
     

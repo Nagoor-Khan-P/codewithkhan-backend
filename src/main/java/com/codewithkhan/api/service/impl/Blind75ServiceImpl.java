@@ -40,7 +40,7 @@ public class Blind75ServiceImpl implements Blind75Service {
         Blind75Problem problem = Blind75Problem.builder()
                 .title(request.getTitle())
                 .difficulty(request.getDifficulty())
-                .topic(request.getTopic())
+                .topics(request.getTopics())
                 .leetcodeUrl(request.getLeetcodeUrl())
                 .videoUrl(request.getVideoUrl())
                 .build();
@@ -53,7 +53,7 @@ public class Blind75ServiceImpl implements Blind75Service {
     }
 
     @Override
-    public UserBlind75Progress updateProgress(UUID userId, Long problemId, ProgressUpdateRequest request) {
+    public UserBlind75Progress updateProgress(UUID userId, UUID problemId, ProgressUpdateRequest request) {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User not found with id: " + userId));
 

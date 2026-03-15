@@ -15,6 +15,7 @@ import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+import java.util.UUID;
 
 @CrossOrigin(origins = "*", maxAge = 3600)
 @RestController
@@ -50,7 +51,7 @@ public class Blind75Controller {
     @PreAuthorize("hasAnyAuthority('USER', 'ADMIN')")
     public ResponseEntity<UserBlind75Progress> updateProgress(
             @AuthenticationPrincipal UserDetailsImpl userDetails,
-            @PathVariable Long problemId,
+            @PathVariable UUID problemId,
             @Valid @RequestBody ProgressUpdateRequest request) {
         
         UserBlind75Progress progress = blind75Service.updateProgress(userDetails.getId(), problemId, request);
