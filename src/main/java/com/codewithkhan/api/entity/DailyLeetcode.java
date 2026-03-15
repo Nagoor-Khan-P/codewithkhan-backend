@@ -17,8 +17,8 @@ import java.time.LocalDate;
 public class DailyLeetcode {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private java.util.UUID id;
 
     @Column(nullable = false)
     private String title;
@@ -29,6 +29,12 @@ public class DailyLeetcode {
     private String leetcodeUrl;
 
     private String videoUrl;
+
+    @Column(columnDefinition = "TEXT")
+    private String intuition;
+
+    @Column(columnDefinition = "TEXT")
+    private String solutionCode;
 
     @Column(nullable = false, unique = true)
     private LocalDate datePosted;

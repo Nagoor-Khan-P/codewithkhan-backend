@@ -2,16 +2,19 @@ package com.codewithkhan.api.controller;
 
 import com.codewithkhan.api.entity.DailyLeetcode;
 import com.codewithkhan.api.payload.request.DailyLeetcodeRequest;
-import com.codewithkhan.api.payload.response.MessageResponse;
+import com.codewithkhan.api.payload.response.StreakResponse;
+import com.codewithkhan.api.security.services.UserDetailsImpl;
 import com.codewithkhan.api.service.DailyLeetcodeService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
+import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.List;
+import java.util.UUID;
 
 @CrossOrigin(origins = "*", maxAge = 3600)
 @RestController
@@ -23,19 +26,40 @@ public class DailyLeetcodeController {
 
     // Publicly accessible daily problems
     @GetMapping
-    public ResponseEntity<List<DailyLeetcode>> getAllDailyProblems() {
-        return ResponseEntity.ok(dailyLeetcodeService.getAllDailyProblems());
+    public ResponseEntity<Page<DailyLeetcode>> getDailyProblems(
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "10") int size
+    ) {
+        return ResponseEntity.ok(dailyLeetcodeService.getDailyProblems(page, size));
+    }
+
+    // Publicly accessible specific problem by id
+    @GetMapping("/{id}")
+    public ResponseEntity<DailyLeetcode> getDailyProblemById(@PathVariable UUID id) {
+        return ResponseEntity.ok(dailyLeetcodeService.getDailyProblemById(id));
     }
 
     // Admin only can post new daily leetcode problem
     @PostMapping
     @PreAuthorize("hasAuthority('ADMIN')")
-    public ResponseEntity<?> postDailyProblem(@Valid @RequestBody DailyLeetcodeRequest request) {
-        try {
-            DailyLeetcode problem = dailyLeetcodeService.postDailyProblem(request);
-            return new ResponseEntity<>(problem, HttpStatus.CREATED);
-        } catch (Exception e) {
-            return ResponseEntity.badRequest().body(new MessageResponse(e.getMessage()));
-        }
+    public ResponseEntity<DailyLeetcode> postDailyProblem(@Valid @RequestBody DailyLeetcodeRequest request) {
+        DailyLeetcode problem = dailyLeetcodeService.postDailyProblem(request);
+        return new ResponseEntity<>(problem, HttpStatus.CREATED);
+    }
+
+    @PostMapping("/{problemId}/toggle")
+    @PreAuthorize("hasAnyAuthority('USER', 'ADMIN')")
+    public ResponseEntity<Void> toggleProgress(
+            @AuthenticationPrincipal UserDetailsImpl userDetails,
+            @PathVariable UUID problemId,
+            @RequestParam boolean completed) {
+        dailyLeetcodeService.toggleProgress(userDetails.getId(), problemId, completed);
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/streak")
+    @PreAuthorize("hasAnyAuthority('USER', 'ADMIN')")
+    public ResponseEntity<StreakResponse> getStreak(@AuthenticationPrincipal UserDetailsImpl userDetails) {
+        return ResponseEntity.ok(dailyLeetcodeService.getLongestAndCurrentStreak(userDetails.getId()));
     }
 }

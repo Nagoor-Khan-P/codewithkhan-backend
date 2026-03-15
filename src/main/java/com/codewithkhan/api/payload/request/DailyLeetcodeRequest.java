@@ -14,4 +14,8 @@ public class DailyLeetcodeRequest {
     private String leetcodeUrl;
 
     private String videoUrl;
+
+    private String intuition;
+
+    private String solutionCode;
 }
