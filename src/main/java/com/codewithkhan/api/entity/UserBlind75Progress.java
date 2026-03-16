@@ -16,6 +16,7 @@ import java.time.Instant;
 @Table(name = "user_blind_75_progress", uniqueConstraints = {
         @UniqueConstraint(columnNames = {"user_id", "problem_id"})
 })
+@com.fasterxml.jackson.annotation.JsonIgnoreProperties({ "hibernateLazyInitializer", "handler" })
 public class UserBlind75Progress {
 
     @Id
@@ -30,8 +31,10 @@ public class UserBlind75Progress {
     @JoinColumn(name = "problem_id", nullable = false)
     private Blind75Problem problem;
 
+    @Builder.Default
+    @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private String status; // TODO, DOING, SOLVED
+    private ProblemStatus status = ProblemStatus.NOT_SOLVED;
 
     @Column(columnDefinition = "TEXT")
     private String notes;

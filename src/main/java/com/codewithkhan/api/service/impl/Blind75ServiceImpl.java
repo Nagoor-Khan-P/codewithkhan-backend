@@ -3,9 +3,11 @@ package com.codewithkhan.api.service.impl;
 import com.codewithkhan.api.entity.Blind75Problem;
 import com.codewithkhan.api.entity.User;
 import com.codewithkhan.api.entity.UserBlind75Progress;
+import com.codewithkhan.api.entity.ProblemStatus;
 import com.codewithkhan.api.exception.ResourceNotFoundException;
 import com.codewithkhan.api.payload.request.Blind75ProblemRequest;
 import com.codewithkhan.api.payload.request.ProgressUpdateRequest;
+import com.codewithkhan.api.payload.response.Blind75ProgressResponse;
 import com.codewithkhan.api.repository.Blind75ProblemRepository;
 import com.codewithkhan.api.repository.UserBlind75ProgressRepository;
 import com.codewithkhan.api.repository.UserRepository;
@@ -14,9 +16,12 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.time.Instant;
+import java.util.Comparator;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import java.util.UUID;
+import java.util.stream.Collectors;
 
 @Service
 public class Blind75ServiceImpl implements Blind75Service {
@@ -71,8 +76,24 @@ public class Blind75ServiceImpl implements Blind75Service {
     }
 
     @Override
-    public List<UserBlind75Progress> getUserProgress(UUID userId) {
-        return progressRepository.findByUserId(userId);
+    public List<Blind75ProgressResponse> getUserProgress(UUID userId) {
+        List<Blind75Problem> allProblems = problemRepository.findAllByOrderBySequenceNumberAsc();
+        List<UserBlind75Progress> userProgress = progressRepository.findByUserId(userId);
+        
+        Map<UUID, UserBlind75Progress> progressMap = userProgress.stream()
+                .collect(Collectors.toMap(p -> p.getProblem().getId(), p -> p));
+
+        return allProblems.stream()
+                .map(problem -> {
+                    UserBlind75Progress progress = progressMap.get(problem.getId());
+                    return Blind75ProgressResponse.builder()
+                            .problem(problem)
+                            .status(progress != null ? progress.getStatus() : ProblemStatus.NOT_SOLVED)
+                            .notes(progress != null ? progress.getNotes() : null)
+                            .lastUpdated(progress != null ? progress.getLastUpdated() : null)
+                            .build();
+                })
+                .collect(Collectors.toList());
     }
 
     @Override

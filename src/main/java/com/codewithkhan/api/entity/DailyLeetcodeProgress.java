@@ -17,6 +17,7 @@ import java.util.UUID;
 @Table(name = "daily_leetcode_progress", uniqueConstraints = {
         @UniqueConstraint(columnNames = {"user_id", "problem_id"})
 })
+@com.fasterxml.jackson.annotation.JsonIgnoreProperties({ "hibernateLazyInitializer", "handler" })
 public class DailyLeetcodeProgress {
 
     @Id
@@ -30,6 +31,11 @@ public class DailyLeetcodeProgress {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "problem_id", nullable = false)
     private DailyLeetcode problem;
+
+    @Builder.Default
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private ProblemStatus status = ProblemStatus.NOT_SOLVED;
 
     @Column(nullable = false)
     private Instant completedAt;

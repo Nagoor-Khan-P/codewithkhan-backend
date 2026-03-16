@@ -2,6 +2,7 @@ package com.codewithkhan.api.controller;
 
 import com.codewithkhan.api.entity.DailyLeetcode;
 import com.codewithkhan.api.payload.request.DailyLeetcodeRequest;
+import com.codewithkhan.api.payload.response.DailyLeetcodeProgressResponse;
 import com.codewithkhan.api.payload.response.StreakResponse;
 import com.codewithkhan.api.security.services.UserDetailsImpl;
 import com.codewithkhan.api.service.DailyLeetcodeService;
@@ -47,6 +48,19 @@ public class DailyLeetcodeController {
         return new ResponseEntity<>(problem, HttpStatus.CREATED);
     }
 
+    @PutMapping("/{id}")
+    @PreAuthorize("hasAuthority('ADMIN')")
+    public ResponseEntity<DailyLeetcode> updateDailyProblem(@PathVariable UUID id, @Valid @RequestBody DailyLeetcodeRequest request) {
+        return ResponseEntity.ok(dailyLeetcodeService.updateDailyProblem(id, request));
+    }
+
+    @DeleteMapping("/{id}")
+    @PreAuthorize("hasAuthority('ADMIN')")
+    public ResponseEntity<Void> deleteDailyProblem(@PathVariable UUID id) {
+        dailyLeetcodeService.deleteDailyProblem(id);
+        return ResponseEntity.noContent().build();
+    }
+
     @PostMapping("/{problemId}/toggle")
     @PreAuthorize("hasAnyAuthority('USER', 'ADMIN')")
     public ResponseEntity<Void> toggleProgress(
@@ -61,5 +75,14 @@ public class DailyLeetcodeController {
     @PreAuthorize("hasAnyAuthority('USER', 'ADMIN')")
     public ResponseEntity<StreakResponse> getStreak(@AuthenticationPrincipal UserDetailsImpl userDetails) {
         return ResponseEntity.ok(dailyLeetcodeService.getLongestAndCurrentStreak(userDetails.getId()));
+    }
+
+    @GetMapping("/progress")
+    @PreAuthorize("hasAnyAuthority('USER', 'ADMIN')")
+    public ResponseEntity<Page<DailyLeetcodeProgressResponse>> getUserProgress(
+            @AuthenticationPrincipal UserDetailsImpl userDetails,
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "10") int size) {
+        return ResponseEntity.ok(dailyLeetcodeService.getUserProgress(userDetails.getId(), page, size));
     }
 }

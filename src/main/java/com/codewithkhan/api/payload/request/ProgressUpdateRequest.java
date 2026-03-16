@@ -1,12 +1,10 @@
 package com.codewithkhan.api.payload.request;
 
-import jakarta.validation.constraints.NotBlank;
+import com.codewithkhan.api.entity.ProblemStatus;
 import lombok.Data;
 
 @Data
 public class ProgressUpdateRequest {
-    @NotBlank
-    private String status; // TODO, DOING, SOLVED
-
+    private ProblemStatus status;
     private String notes;
 }

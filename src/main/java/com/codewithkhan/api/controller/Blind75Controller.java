@@ -4,6 +4,7 @@ import com.codewithkhan.api.entity.Blind75Problem;
 import com.codewithkhan.api.entity.UserBlind75Progress;
 import com.codewithkhan.api.payload.request.Blind75ProblemRequest;
 import com.codewithkhan.api.payload.request.ProgressUpdateRequest;
+import com.codewithkhan.api.payload.response.Blind75ProgressResponse;
 import com.codewithkhan.api.security.services.UserDetailsImpl;
 import com.codewithkhan.api.service.Blind75Service;
 import jakarta.validation.Valid;
@@ -60,11 +61,10 @@ public class Blind75Controller {
     // Authenticated user tracking their progress
     @GetMapping("/progress")
     @PreAuthorize("hasAnyAuthority('USER', 'ADMIN')")
-    public ResponseEntity<List<UserBlind75Progress>> getUserProgress(@AuthenticationPrincipal UserDetailsImpl userDetails) {
+    public ResponseEntity<List<Blind75ProgressResponse>> getUserProgress(@AuthenticationPrincipal UserDetailsImpl userDetails) {
         return ResponseEntity.ok(blind75Service.getUserProgress(userDetails.getId()));
     }
 
-    // Authenticated user updating problem status (TODO, DOING, SOLVED)
     @PostMapping("/progress/{problemId}")
     @PreAuthorize("hasAnyAuthority('USER', 'ADMIN')")
     public ResponseEntity<UserBlind75Progress> updateProgress(

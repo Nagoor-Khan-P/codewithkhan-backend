@@ -12,4 +12,5 @@ import java.util.UUID;
 public interface DailyLeetcodeProgressRepository extends JpaRepository<DailyLeetcodeProgress, UUID> {
     List<DailyLeetcodeProgress> findByUserId(UUID userId);
     Optional<DailyLeetcodeProgress> findByUserIdAndProblemId(UUID userId, UUID problemId);
+    List<DailyLeetcodeProgress> findByUserIdAndProblemIdIn(UUID userId, List<UUID> problemIds);
 }

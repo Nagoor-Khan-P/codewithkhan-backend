@@ -1,0 +1,137 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.codewithkhan:api >------------------------
+[INFO] Building codewithkhan-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ api ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ api ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 52 source files with javac [debug release 21] to target\classes
+[INFO] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/DailyLeetcodeServiceImpl.java:[107,28] cannot find symbol
+  symbol:   method getProblem()
+  location: variable p of type com.codewithkhan.api.entity.DailyLeetcodeProgress
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/DailyLeetcodeServiceImpl.java:[109,17] incompatible types: inference variable T has incompatible bounds
+    upper bounds: java.lang.Comparable<? super T>
+    lower bounds: java.lang.Object
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[41,87] cannot find symbol
+  symbol:   method getTitle()
+  location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[43,28] cannot find symbol
+  symbol:   method setSequenceNumber(int)
+  location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[46,33] cannot find symbol
+  symbol:   method getSequenceNumber()
+  location: variable existing of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[46,74] cannot find symbol
+  symbol:   method getSequenceNumber()
+  location: variable existing of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[47,33] cannot find symbol
+  symbol:   method setSequenceNumber(int)
+  location: variable existing of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[56,16] cannot find symbol
+  symbol:   method setSequenceNumber(java.lang.Integer)
+  location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[57,16] cannot find symbol
+  symbol:   method setTitle(java.lang.String)
+  location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[58,16] cannot find symbol
+  symbol:   method setDifficulty(java.lang.String)
+  location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[59,16] cannot find symbol
+  symbol:   method setTopics(java.util.List<java.lang.String>)
+  location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[60,16] cannot find symbol
+  symbol:   method setLeetcodeUrl(java.lang.String)
+  location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[61,16] cannot find symbol
+  symbol:   method setVideoUrl(java.lang.String)
+  location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[91,21] cannot find symbol
+  symbol:   method setStatus(com.codewithkhan.api.entity.ProblemStatus)
+  location: variable progress of type com.codewithkhan.api.entity.UserBlind75Progress
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[92,21] cannot find symbol
+  symbol:   method setNotes(java.lang.String)
+  location: variable progress of type com.codewithkhan.api.entity.UserBlind75Progress
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[93,21] cannot find symbol
+  symbol:   method setLastUpdated(java.time.Instant)
+  location: variable progress of type com.codewithkhan.api.entity.UserBlind75Progress
+[INFO] 16 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.534 s
+[INFO] Finished at: 2026-03-16T12:42:33+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project api: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/DailyLeetcodeServiceImpl.java:[107,28] cannot find symbol
+[ERROR]   symbol:   method getProblem()
+[ERROR]   location: variable p of type com.codewithkhan.api.entity.DailyLeetcodeProgress
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/DailyLeetcodeServiceImpl.java:[109,17] incompatible types: inference variable T has incompatible bounds
+[ERROR]     upper bounds: java.lang.Comparable<? super T>
+[ERROR]     lower bounds: java.lang.Object
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[41,87] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[43,28] cannot find symbol
+[ERROR]   symbol:   method setSequenceNumber(int)
+[ERROR]   location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[46,33] cannot find symbol
+[ERROR]   symbol:   method getSequenceNumber()
+[ERROR]   location: variable existing of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[46,74] cannot find symbol
+[ERROR]   symbol:   method getSequenceNumber()
+[ERROR]   location: variable existing of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/config/DataSeeder.java:[47,33] cannot find symbol
+[ERROR]   symbol:   method setSequenceNumber(int)
+[ERROR]   location: variable existing of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[56,16] cannot find symbol
+[ERROR]   symbol:   method setSequenceNumber(java.lang.Integer)
+[ERROR]   location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[57,16] cannot find symbol
+[ERROR]   symbol:   method setTitle(java.lang.String)
+[ERROR]   location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[58,16] cannot find symbol
+[ERROR]   symbol:   method setDifficulty(java.lang.String)
+[ERROR]   location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[59,16] cannot find symbol
+[ERROR]   symbol:   method setTopics(java.util.List<java.lang.String>)
+[ERROR]   location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[60,16] cannot find symbol
+[ERROR]   symbol:   method setLeetcodeUrl(java.lang.String)
+[ERROR]   location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[61,16] cannot find symbol
+[ERROR]   symbol:   method setVideoUrl(java.lang.String)
+[ERROR]   location: variable problem of type com.codewithkhan.api.entity.Blind75Problem
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[91,21] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.codewithkhan.api.entity.ProblemStatus)
+[ERROR]   location: variable progress of type com.codewithkhan.api.entity.UserBlind75Progress
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[92,21] cannot find symbol
+[ERROR]   symbol:   method setNotes(java.lang.String)
+[ERROR]   location: variable progress of type com.codewithkhan.api.entity.UserBlind75Progress
+[ERROR] /C:/Users/91901/.gemini/antigravity/scratch/codewithkhan-backend/src/main/java/com/codewithkhan/api/service/impl/Blind75ServiceImpl.java:[93,21] cannot find symbol
+[ERROR]   symbol:   method setLastUpdated(java.time.Instant)
+[ERROR]   location: variable progress of type com.codewithkhan.api.entity.UserBlind75Progress
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
